@@ -1,0 +1,7 @@
+(educat* OR student* OR learn* OR teach* OR pedagog* OR "e-learning" OR "online learning" OR "collaborative learning" OR "learning analytics")
+AND
+("agentic" OR "multi-agent" OR "multiagent" OR "multi agent" OR "agent-based" OR "AI agent" OR "AI agents" OR "LLM agent" OR "LLM agents" OR "LLM-based agent" OR "LLM-based agents" OR "LLM-powered agent" OR "LLM-powered agents" OR "autonomous agent" OR "autonomous agents" OR "intelligent agent" OR "intelligent agents" OR "pedagogical agent" OR "pedagogical agents")
+AND
+("cognitive depth" OR "cognitive level" OR "cognitive levels" OR "cognitive engagement" OR "cognitive presence" OR "Community of Inquiry" OR "Bloom's taxonomy" OR "Bloom taxonomy" OR "Blooms taxonomy" OR "Bloom's revised taxonomy" OR "SOLO taxonomy" OR "depth of knowledge" OR ICAP OR "higher-order thinking" OR "higher order thinking" OR "critical thinking" OR "reflective writing" OR "reflection depth" OR "depth of reflection" OR "student reflection")
+AND
+(classif* OR annotat* OR "automated assessment" OR "automatic assessment" OR "automated evaluation" OR "automatic evaluation" OR "automated scoring" OR "automatic scoring" OR "automated grading" OR "automatic grading" OR "cognitive assessment" OR "content analysis" OR "discourse analysis" OR "text analysis" OR "automated coding" OR "qualitative coding" OR "LLM-as-a-judge" OR "evaluation layer" OR "auto-scoring")
